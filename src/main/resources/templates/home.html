@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html
+        lang="en"
+        th:replace="~{base :: parent(~{::#contents},~{::title},~{::script})}"
+>
+<head>
+    <title layout:fragment="title">Home Page</title>
+</head>
+<body>
+    <div layout:fragment="contents">
+        <h1 class="text-2xl font-bold">Welcome to the Home Page</h1>
+        <p>This is your main content.</p>
+    </div>
+
+    <div layout:fragment="script">
+        <script>
+            console.log("Home Page Loaded");
+        </script>
+    </div>
+</body>
+</html>
